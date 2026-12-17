@@ -1,0 +1,46 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PR Photo AI</title>
+</head>
+<body>
+
+<div class="app">
+
+  <main class="main">
+    <header class="topbar">
+      <div class="brand">
+        <span class="logo">P</span>
+        <div>
+          <h2>PR PHOTO AI</h2>
+          <small>PHOTO ENHANCER</small>
+        </div>
+      </div>
+      <span class="live"><i></i> Live Preview</span>
+    </header>
+
+    <h1>Photo Enhancer</h1>
+    <p class="subtitle">Make your photos look clearer and sharper.</p>
+
+    <section class="workspace">
+      <div class="preview-card">
+        <h3>Photo Preview</h3>
+        <div class="image-area">
+          <div id="emptyState">Your photo will appear here</div>
+          <img id="previewImage" alt="Uploaded photo">
+          <div id="loadingOverlay">
+            <div class="spinner"></div>
+            <p>Processing Preview...</p>
+          </div>
+        </div>
+        <div class="status">
+          <span id="previewStatus">✦ Live Photo Preview</span>
+          <span id="fileName">Ready</span>
+        </div>
+      </div>
+
+      <div class="upload-card" id="uploadPanel">
+        <div class="plus-icon">+</div>
